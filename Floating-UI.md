@@ -148,4 +148,7 @@ export default function Popover({
 
 ## ⚙️ 설치 (Installation)
 
-npm install @floating-ui/react OR pnpm add @floating-ui/react
+```bash
+npm install @floating-ui/react
+pnpm add @floating-ui/react
+```
